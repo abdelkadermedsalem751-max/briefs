@@ -87,11 +87,6 @@ window.PROJECTS = [
   d:['تطبيق لمعلم الابتدائية على Android وiPhone: الدروس والتحضير وسجل النداء والنتائج والتخطيط، بالعربية والفرنسية.',
      'Application pour l’instituteur, Android et iPhone : leçons, préparation, appel, résultats et planification, en arabe et en français.',
      'A primary-teacher app for Android and iPhone: lessons, preparation, attendance, results and planning, in Arabic and French.']},
- {id:'app-tarbawi', c:['app'], n:9,
-  t:['التربوي — منصة تعليمية','Tarbawi — plateforme éducative','Tarbawi — education platform'],
-  d:['منصة تربط المعلم والأستاذ والمدير والمفتش والإدارة الجهوية والوزارة وأولياء الأمور، على الهاتف والحاسوب.',
-     'Plateforme reliant enseignants, directeurs, inspecteurs, directions régionales, ministère et parents, sur mobile et ordinateur.',
-     'A platform linking teachers, heads, inspectors, regional offices, the ministry and parents, on phone and desktop.']},
  {id:'app-akhlaa', c:['app'], n:8,
   t:['أخلاء — تطبيق','Akhlaa — application','Akhlaa — app'],
   d:['تطبيق لمتابعة «الأكياس» التعاونية بين الأصدقاء: المدفوعات والتنبيهات والتعهدات بشفافية.','Application de suivi des cagnottes solidaires entre amis : paiements, alertes et engagements, en toute transparence.','An app for tracking shared savings pots among friends: payments, reminders and pledges, all in the open.']}

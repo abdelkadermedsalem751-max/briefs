@@ -39,8 +39,6 @@ SRC = {
  'app-ustadh': [GP+'2_رفيق_الأستاذ/1_صور_المتجر/feature_graphic_1024x500.png'] + [GP+f'2_رفيق_الأستاذ/1_صور_المتجر/phone_screenshots_AR/{i:02d}.png' for i in range(1, 8)],
  'app-mouallim': [D+'أيقونات_رفيق_المعلم/play_feature_1024x500.png'] + [GP+f'1_رفيق_المعلم/1_صور_المتجر/phone_screenshots_AR/{i:02d}.png' for i in range(1, 7)],
  'app-akhlaa': [GP+'3_أخلاء/1_صور_المتجر/feature_graphic_1024x500.png'] + [GP+f'3_أخلاء/1_صور_المتجر/phone_screenshots_AR/{i:02d}.png' for i in range(1, 8)],
- 'app-tarbawi': [TB+'الأيقونات/الشعار_الأصلي.png'] + [TB+'دليل_التطبيق/صور/'+n for n in
-                 ('f_home.png', 'a_home.png', 'dk_r_home.png', 'f_prep.png', 'a_results.png', 'f_plan.png', 'dk_i_home.png', '00_login.png')],
  'site-vareni': ['tools/raw/sites/vareni-ar.png', 'tools/raw/sites/vareni-fr.png', 'tools/raw/sites/vareni-m.png'],
  'site-chinguetti': ['tools/raw/sites/chinguetti.png', 'tools/raw/sites/chinguetti-m.png'],
  'personal': [W+'video/profile.webp'],
