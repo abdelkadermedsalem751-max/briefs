@@ -28,7 +28,6 @@ SRC = {
  'abu-ubaida-tr': drv(10, 8, 11, 32, 9, 14, 16, 42),
  'bio17': drv(1, 55, 54, 50, 45, 46, 47, 48, 49),
  'winter-univ': drv(28, 27),
- 'unem': drv(41, 95, 131, 132, 133, 134, 135, 136, 137, 138, 139),
  'ouadane-gate': drv(2),
  'consumer': ['tools/raw/behance/ouadane-consumer.webp'],
  'ads': [f'tools/raw/behance/ad-{i:02d}.webp' for i in list(range(1, 19)) + [20, 21, 22, 23]],
