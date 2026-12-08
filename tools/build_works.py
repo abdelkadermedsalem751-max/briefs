@@ -7,7 +7,7 @@ HOME = 'C:/Users/hp/Desktop/'
 D = HOME + 'Rafiq-38-Designs/07_التصاميم_والشعارات/'
 GP = HOME + 'Rafiq-38-Designs/Google_Play_Rafiq/'
 TB = HOME + 'Rafiq-38-Designs/01_التطبيقات/تربوي/'
-DRV = 'C:/Users/hp/AppData/Local/Temp/claude/s/103209535336/scratchpad/drive/'
+DRV = 'C:/Users/hp/Desktop/briefs-site/tools/raw/drive/'
 W = 'works/img/'
 
 def drv(*nums):
